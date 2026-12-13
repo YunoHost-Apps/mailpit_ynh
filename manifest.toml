@@ -7,7 +7,7 @@ name = "Mailpit"
 description.en = "Modern SMTP testing server with web UI to inspect captured emails"
 description.fr = "Serveur SMTP de test moderne avec interface web pour inspecter les emails"
 
-version = "1.34.1~ynh1"
+version = "1.35.1~ynh1"
 
 maintainers = ["patou"]
 
@@ -50,20 +50,20 @@ ram.runtime = "50M"
     in_subdir = false
 
         [resources.sources.main.amd64]
-        url = "https://github.com/axllent/mailpit/releases/download/v1.34.1/mailpit-linux-amd64.tar.gz"
-        sha256 = "018fb5d931f8d3725ea46839622fcb89ab2440a104186c7f410a74ada04895cc"
+        url = "https://github.com/axllent/mailpit/releases/download/v1.35.1/mailpit-linux-amd64.tar.gz"
+        sha256 = "f4c0d62fcb32faa9747037990dc7667a255224055c9ed482511448fd85e94e20"
 
         [resources.sources.main.i386]
-        url = "https://github.com/axllent/mailpit/releases/download/v1.34.1/mailpit-linux-386.tar.gz"
-        sha256 = "51b274e17cda3b9235f83bbd813b4c5c035aec699be0823c0b893c4f83359e9a"
+        url = "https://github.com/axllent/mailpit/releases/download/v1.35.1/mailpit-linux-386.tar.gz"
+        sha256 = "8472de55fa595994b5b46f4148bc1ad96f099949fcc80ecdb92e0ab2d97ada2d"
 
         [resources.sources.main.armhf]
-        url = "https://github.com/axllent/mailpit/releases/download/v1.34.1/mailpit-linux-arm.tar.gz"
-        sha256 = "d6a9fbe720691d5ba9d7a07652c01bb5ffbcf38dd76ce6af83fbd4180e045b9a"
+        url = "https://github.com/axllent/mailpit/releases/download/v1.35.1/mailpit-linux-arm.tar.gz"
+        sha256 = "f8c9018aba10af729092d066dee96abe5d0ae5f0dca94e9cb732a1c45f9536e1"
 
         [resources.sources.main.arm64]
-        url = "https://github.com/axllent/mailpit/releases/download/v1.34.1/mailpit-linux-arm64.tar.gz"
-        sha256 = "0561a0dd94fa42836854c10eaadce02d176e8ff0cbfb556243d92ccc5dbf473b"
+        url = "https://github.com/axllent/mailpit/releases/download/v1.35.1/mailpit-linux-arm64.tar.gz"
+        sha256 = "50d1fbf5d9bb63c0eb283ec6061ae3bbe22ad37ec18115687303355514730874"
 
         [resources.sources.main.autoupdate]
         strategy = "latest_github_release"
